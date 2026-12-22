@@ -80,3 +80,17 @@ Each task is a [Harbor](https://github.com/harbor-framework/harbor) task; the ta
 - Equivalence checks that time out count as a pass unless `timeout_is_pass: False`.
 - For new models, adapt the vLLM flags (parallelism, parsers, context length) from the
   scripts in `slurm/`.
+
+## Citation
+
+```
+@misc{domingo2026ruchdlagnosticrulecompletion,
+      title={RuC: HDL-Agnostic Rule Completion Benchmark Generation}, 
+      author={Arnau Ayguadé Domingo and Miquel Alberti-Binimelis and Cristian Gutierrez-Gomez and Emanuele Parisi and Razine Moundir Ghorab and Miquel Moreto and Gokcen Kestor and Dario Garcia-Gasulla},
+      year={2026},
+      eprint={2604.27780},
+      archivePrefix={arXiv},
+      primaryClass={cs.AR},
+      url={https://arxiv.org/abs/2604.27780}, 
+}
+```
